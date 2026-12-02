@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Next.js build outputs
+.next/
+out/
+build/
+next-env.d.ts
+*.tsbuildinfo
+
+# Environment & Secrets (Check #13)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local SQLite Databases & Storage
+.cache/
+data/
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+*.sqlite*
+storage/
+uploads/
+
+# Test artifacts
+playwright-report/
+test-results/
+coverage/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/

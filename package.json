@@ -1,0 +1,46 @@
+{
+  "name": "mulkdeyer",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "postbuild": "node -e \"const fs=require('fs');if(fs.existsSync('.next/standalone')){if(fs.existsSync('.next/static'))fs.cpSync('.next/static','.next/standalone/.next/static',{recursive:true,force:true});if(fs.existsSync('public'))fs.cpSync('public','.next/standalone/public',{recursive:true,force:true});}\"",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "db:seed": "tsx --conditions=react-server src/lib/db/seed.ts",
+    "test": "vitest run",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
+    "bcryptjs": "3.0.3",
+    "cheerio": "^1.0.0",
+    "drizzle-orm": "0.45.4",
+    "jose": "^6.0.0",
+    "lucide-react": "^0.511.0",
+    "next": "16.4.6",
+    "pg": "8.23.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "^0.0.1",
+    "sharp": "0.35.6",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "^24.0.0",
+    "@types/pg": "^8.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "eslint": "^9.0.0",
+    "eslint-config-next": "16.4.6",
+    "tailwindcss": "4.3.5",
+    "tsx": "^4.21.0",
+    "typescript": "^5.8.3",
+    "vitest": "5.1.2"
+  }
+}
